@@ -1,5 +1,7 @@
 # AcreSync
 
+Built for ETHSummit Mumbai.
+
 A SEBI-compliant SM-REIT platform: traditional escrow for money, an on-chain shadow ledger for evidence.
 
 The chain **attests and never custodies**. Rupees move through regulated bank rails; what goes on-chain is a
